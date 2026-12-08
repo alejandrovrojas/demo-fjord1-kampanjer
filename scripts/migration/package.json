@@ -1,0 +1,30 @@
+{
+  "name": "migration",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "crawl": "tsx src/crawl.ts",
+    "analyze": "tsx src/analyze.ts",
+    "transform": "tsx src/transform.ts",
+    "import": "tsx src/import.ts",
+    "migrate-tables": "tsx src/migrate-tables.ts",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@portabletext/block-tools": "^6.0.2",
+    "@sanity/client": "^8.7.0",
+    "@sanity/schema": "^6.16.0",
+    "cheerio": "^1.2.0",
+    "jsdom": "^30.1.1",
+    "nanoid": "^6.0.1",
+    "p-limit": "^7.3.3"
+  },
+  "devDependencies": {
+    "@fjord1/config": "workspace:*",
+    "@types/jsdom": "^30.0.0",
+    "@types/node": "^26.6.2",
+    "domhandler": "^6.0.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

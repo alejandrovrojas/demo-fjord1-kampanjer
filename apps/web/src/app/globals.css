@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@plugin "@tailwindcss/typography";
+@theme {
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, sans-serif;
+  /* Fjord1 blue – placeholder tokens until the design system is delivered */
+  --color-brand-50: #eef6ff;
+  --color-brand-100: #d9ebff;
+  --color-brand-500: #1d6fd8;
+  --color-brand-700: #0b4f9c;
+  --color-brand-900: #062b57;
+}
+
+/* In the base layer so components can override it (e.g. fields that show focus on their wrapper) */
+@layer base {
+  :focus-visible {
+    outline: 3px solid var(--color-brand-700);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

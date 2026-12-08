@@ -1,0 +1,22 @@
+// Dataset embeddings projection for semantic search (text::semanticSimilarity).
+// Apply with: pnpm --filter studio embeddings:enable
+{
+  _type in ["page", "county", "article"] => {
+    title,
+    "lead": pt::text(lead),
+    "body": pt::text(body),
+    "content": array::join(array::compact([
+      pt::text(pageBuilder[].content[]),
+      pt::text(pageBuilder[].text[]),
+      pt::text(pageBuilder[].intro[]),
+      pt::text(pageBuilder[].cards[].text[]),
+      pt::text(pageBuilder[].columns[].content[].content[]),
+      pt::text(pageBuilder[].columns[].content[].cards[].text[]),
+      array::join(array::compact(pageBuilder[].heading), ". "),
+      array::join(array::compact(pageBuilder[].cards[].title), ". "),
+      array::join(array::compact(pageBuilder[].columns[].content[].cards[].title), ". ")
+    ]), "\n")
+  },
+  _type == "route" => { title, routeNumber, "from": from.name, "to": to.name, "info": pt::text(generalInfo) },
+  _type == "faqItem" => { question, category, "answer": pt::text(answer) }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "studio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "sanity dev",
+    "build": "sanity build",
+    "deploy": "sanity deploy",
+    "schema:deploy": "sanity schema deploy",
+    "typegen": "sanity schema extract --force --enforce-required-fields --path=./schema.json && sanity typegen generate",
+    "typecheck": "tsc",
+    "embeddings:enable": "sanity datasets embeddings enable production --projection \"$(grep -v '^//' embeddings-projection.groq)\"",
+    "embeddings:status": "sanity datasets embeddings status production"
+  },
+  "dependencies": {
+    "@fjord1/entur": "workspace:*",
+    "@sanity/document-internationalization": "^6.2.37",
+    "@sanity/icons": "^5.2.2",
+    "@sanity/ui": "^4.2.7",
+    "@sanity/vision": "^6.17.0",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "sanity": "^6.17.0",
+    "sanity-plugin-mux-input": "^5.0.12",
+    "styled-components": "^6.5.3"
+  },
+  "devDependencies": {
+    "@fjord1/config": "workspace:*",
+    "@types/react": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}

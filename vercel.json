@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "services": {
+    "studio": {
+      "root": "apps/studio",
+      "framework": "sanity",
+      "buildCommand": "SANITY_STUDIO_BASEPATH=/studio sanity build dist/studio",
+      "outputDirectory": "dist",
+      "rewrites": [{ "source": "/studio/:path*", "destination": "/studio/index.html" }]
+    },
+    "web": {
+      "root": "apps/web",
+      "framework": "nextjs"
+    }
+  },
+  "rewrites": [
+    { "source": "/studio", "destination": { "service": "studio" } },
+    { "source": "/studio/(.*)", "destination": { "service": "studio" } },
+    { "source": "/(.*)", "destination": { "service": "web" } }
+  ]
+}

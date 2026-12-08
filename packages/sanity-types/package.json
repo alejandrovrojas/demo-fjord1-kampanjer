@@ -1,0 +1,13 @@
+{
+  "name": "@fjord1/sanity-types",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/sanity.types.ts"
+  },
+  "sideEffects": false,
+  "devDependencies": {
+    "@sanity/client": "^8.7.0"
+  }
+}

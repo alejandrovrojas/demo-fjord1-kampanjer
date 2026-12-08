@@ -1,0 +1,26 @@
+{
+  "name": "fjord1",
+  "private": true,
+  "packageManager": "pnpm@11.20.0",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "typecheck": "turbo run typecheck",
+    "typegen": "pnpm --filter studio typegen",
+    "crawl": "pnpm --filter migration crawl",
+    "analyze": "pnpm --filter migration analyze",
+    "transform": "pnpm --filter migration transform",
+    "migrate:import": "pnpm --filter migration run import"
+  },
+  "devDependencies": {
+    "turbo": "latest",
+    "typescript": "latest",
+    "prettier": "latest"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "scripts/*"
+  ]
+}

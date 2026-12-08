@@ -1,0 +1,546 @@
+{
+  "Åfarnes": {
+    "id": "NSR:StopPlace:58516",
+    "name": "Åfarnes ferjekai",
+    "lng": 7.504596,
+    "lat": 62.6637
+  },
+  "Sølsnes": {
+    "id": "NSR:StopPlace:58750",
+    "name": "Sølsnes ferjekai",
+    "lng": 7.464277,
+    "lat": 62.684834
+  },
+  "Arasvika": {
+    "id": "NSR:StopPlace:58528",
+    "name": "Arasvika ferjekai",
+    "lng": 8.43544,
+    "lat": 63.165521
+  },
+  "Hennset": {
+    "id": "NSR:StopPlace:59672",
+    "name": "Hennset ferjekai",
+    "lng": 8.435569,
+    "lat": 63.136297
+  },
+  "Aukra": {
+    "id": "NSR:StopPlace:58741",
+    "name": "Aukra ferjekai",
+    "lng": 6.917251,
+    "lat": 62.780687
+  },
+  "Hollingsholmen": {
+    "id": "NSR:StopPlace:58559",
+    "name": "Hollingsholmen ferjekai",
+    "lng": 6.973588,
+    "lat": 62.776985
+  },
+  "Edøya": {
+    "id": "NSR:StopPlace:58531",
+    "name": "Edøya ferjekai",
+    "lng": 8.136779,
+    "lat": 63.286401
+  },
+  "Sandvika": {
+    "id": "NSR:StopPlace:58509",
+    "name": "Sandvika ferjekai",
+    "lng": 8.131857,
+    "lat": 63.233106
+  },
+  "Eidsdal": {
+    "id": "NSR:StopPlace:62880",
+    "name": "Eidsdal kai",
+    "lng": 7.173608,
+    "lat": 62.262746
+  },
+  "Linge": {
+    "id": "NSR:StopPlace:58657",
+    "name": "Linge ferjekai",
+    "lng": 7.187532,
+    "lat": 62.284376
+  },
+  "Halsa": {
+    "id": "NSR:StopPlace:58512",
+    "name": "Halsa ferjekai",
+    "lng": 8.227926,
+    "lat": 63.068413
+  },
+  "Kanestraum": {
+    "id": "NSR:StopPlace:58527",
+    "name": "Kanestraum ferjekai",
+    "lng": 8.124864,
+    "lat": 63.053078
+  },
+  "Hareid": {
+    "id": "NSR:StopPlace:60039",
+    "name": "Hareid kai",
+    "lng": 6.03036,
+    "lat": 62.370496
+  },
+  "Sulesund": {
+    "id": "NSR:StopPlace:58755",
+    "name": "Sulesund ferjekai",
+    "lng": 6.164832,
+    "lat": 62.395127
+  },
+  "Hundeidvika": null,
+  "Festøya": {
+    "id": "NSR:StopPlace:58767",
+    "name": "Festøya ferjekai",
+    "lng": 6.331459,
+    "lat": 62.374879
+  },
+  "Kvanne": {
+    "id": "NSR:StopPlace:58409",
+    "name": "Kvanne ferjekai",
+    "lng": 8.531334,
+    "lat": 62.888533
+  },
+  "Rykkjem": {
+    "id": "NSR:StopPlace:58508",
+    "name": "Rykkjem ferjekai",
+    "lng": 8.48608,
+    "lat": 62.878853
+  },
+  "Leknes": {
+    "id": "NSR:StopPlace:58766",
+    "name": "Lekneset ferjekai",
+    "lng": 6.5345,
+    "lat": 62.205859
+  },
+  "Sæbø": {
+    "id": "NSR:StopPlace:58765",
+    "name": "Sæbø ferjekai",
+    "lng": 6.475821,
+    "lat": 62.210998
+  },
+  "Molde": {
+    "id": "NSR:StopPlace:58735",
+    "name": "Molde ferjekai",
+    "lng": 7.169392,
+    "lat": 62.737087
+  },
+  "Sekken": {
+    "id": "NSR:StopPlace:58511",
+    "name": "Sekken kai",
+    "lng": 7.303229,
+    "lat": 62.675079
+  },
+  "Seivika": {
+    "id": "NSR:StopPlace:58753",
+    "name": "Seivika ferjekai",
+    "lng": 7.869786,
+    "lat": 63.11179
+  },
+  "Tømmervåg": {
+    "id": "NSR:StopPlace:58524",
+    "name": "Tømmervåg ferjekai",
+    "lng": 7.955199,
+    "lat": 63.153242
+  },
+  "Solholmen": {
+    "id": "NSR:StopPlace:58739",
+    "name": "Solholmen ferjekai",
+    "lng": 6.93752,
+    "lat": 62.719461
+  },
+  "Mordalsvågen": {
+    "id": "NSR:StopPlace:58737",
+    "name": "Mordalsvågen ferjekai",
+    "lng": 6.986125,
+    "lat": 62.728775
+  },
+  "Standal": {
+    "id": "NSR:StopPlace:39713",
+    "name": "Standal ferjekai",
+    "lng": 6.423177,
+    "lat": 62.266216
+  },
+  "Store Kalvøy": {
+    "id": "NSR:StopPlace:58525",
+    "name": "Store Kalvøy kai",
+    "lng": 6.20374,
+    "lat": 62.526923
+  },
+  "Trandal": {
+    "id": "NSR:StopPlace:58521",
+    "name": "Trandal ferjekai",
+    "lng": 6.500688,
+    "lat": 62.260997
+  },
+  "Valderøya": {
+    "id": "NSR:StopPlace:58747",
+    "name": "Valderøya hurtigbåtkai",
+    "lng": 6.128654,
+    "lat": 62.49595
+  },
+  "Stranda": {
+    "id": "NSR:StopPlace:58898",
+    "name": "Stranda kai",
+    "lng": 6.949091,
+    "lat": 62.308792
+  },
+  "Liabygda": {
+    "id": "NSR:StopPlace:58900",
+    "name": "Liabygda ferjekai",
+    "lng": 7.006032,
+    "lat": 62.308419
+  },
+  "Sykkylven": {
+    "id": "NSR:StopPlace:58313",
+    "name": "Sykkylven ferjekai",
+    "lng": 6.547975,
+    "lat": 62.41009
+  },
+  "Magerholm": {
+    "id": "NSR:StopPlace:58535",
+    "name": "Magerholm ferjekai",
+    "lng": 6.497262,
+    "lat": 62.432451
+  },
+  "Bognes": {
+    "id": "NSR:StopPlace:58671",
+    "name": "Bognes ferjekai",
+    "lng": 16.072446,
+    "lat": 68.223491
+  },
+  "Skarberget": {
+    "id": "NSR:StopPlace:48048",
+    "name": "Skarberget ferjekai",
+    "lng": 16.234818,
+    "lat": 68.232394
+  },
+  "Drag": {
+    "id": "NSR:StopPlace:48060",
+    "name": "Drag ferjekai",
+    "lng": 16.080263,
+    "lat": 68.0478
+  },
+  "Kjøpsvik": {
+    "id": "NSR:StopPlace:58677",
+    "name": "Kjøpsvik ferje- og hurtigbåtkai",
+    "lng": 16.358321,
+    "lat": 68.093574
+  },
+  "Mortavika": {
+    "id": "NSR:StopPlace:58653",
+    "name": "Mortavika kai",
+    "lng": 5.587988,
+    "lat": 59.137146
+  },
+  "Arsvågen": {
+    "id": "NSR:StopPlace:58499",
+    "name": "Arsvågen kai",
+    "lng": 5.452695,
+    "lat": 59.170514
+  },
+  "Stavanger": null,
+  "Hommersåk": {
+    "id": "NSR:StopPlace:58566",
+    "name": "Hommersåk kai",
+    "lng": 5.847987,
+    "lat": 58.930394
+  },
+  "Byøyene": null,
+  "Brekstad": {
+    "id": "NSR:StopPlace:58600",
+    "name": "Brekstad kai",
+    "lng": 9.668055,
+    "lat": 63.686922
+  },
+  "Valset": {
+    "id": "NSR:StopPlace:58666",
+    "name": "Valset ferjekai",
+    "lng": 9.687876,
+    "lat": 63.638596
+  },
+  "Levanger": {
+    "id": "NSR:StopPlace:46011",
+    "name": "Levanger ferjekai",
+    "lng": 11.299519,
+    "lat": 63.749255
+  },
+  "Hokstad": {
+    "id": "NSR:StopPlace:61311",
+    "name": "Hokstad ferjekai",
+    "lng": 11.167898,
+    "lat": 63.798322
+  },
+  "Askvoll": {
+    "id": "NSR:StopPlace:58326",
+    "name": "Askvoll kai",
+    "lng": 5.064308,
+    "lat": 61.345671
+  },
+  "Værlandet": {
+    "id": "NSR:StopPlace:58346",
+    "name": "Værlandet ferjekai",
+    "lng": 4.73956,
+    "lat": 61.303838
+  },
+  "Fure": {
+    "id": "NSR:StopPlace:58345",
+    "name": "Fure ferjekai",
+    "lng": 5.085082,
+    "lat": 61.297958
+  },
+  "Gjervik": {
+    "id": "NSR:StopPlace:58325",
+    "name": "Gjervik ferjekai",
+    "lng": 5.015905,
+    "lat": 61.348278
+  },
+  "Breistein": {
+    "id": "NSR:StopPlace:59341",
+    "name": "Breistein kai",
+    "lng": 5.399287,
+    "lat": 60.490414
+  },
+  "Valestrand": {
+    "id": "NSR:StopPlace:59342",
+    "name": "Valestrand ferjekai",
+    "lng": 5.427255,
+    "lat": 60.505088
+  },
+  "Fedje": {
+    "id": "NSR:StopPlace:33482",
+    "name": "Fedje ferjekai",
+    "lng": 4.714331,
+    "lat": 60.782254
+  },
+  "Sævrøy": {
+    "id": "NSR:StopPlace:58474",
+    "name": "Sævrøyna ferjekai",
+    "lng": 4.830771,
+    "lat": 60.788703
+  },
+  "Gjermundshavn": null,
+  "Årsnes": {
+    "id": "NSR:StopPlace:59333",
+    "name": "Årsnes ferjekai",
+    "lng": 6.019833,
+    "lat": 60.054168
+  },
+  "Varaldsøy": {
+    "id": "NSR:StopPlace:62784",
+    "name": "Varaldsøy båtkai",
+    "lng": 5.973156,
+    "lat": 60.086938
+  },
+  "Halhjem": {
+    "id": "NSR:StopPlace:58463",
+    "name": "Halhjem ferjekai",
+    "lng": 5.426694,
+    "lat": 60.145863
+  },
+  "Våge": {
+    "id": "NSR:StopPlace:58466",
+    "name": "Våge kai",
+    "lng": 5.524004,
+    "lat": 60.046516
+  },
+  "Hatvik": {
+    "id": "NSR:StopPlace:58436",
+    "name": "Hatvik ferjekai",
+    "lng": 5.536686,
+    "lat": 60.208362
+  },
+  "Venjaneset": {
+    "id": "NSR:StopPlace:59332",
+    "name": "Venjaneset ferjekai",
+    "lng": 5.593157,
+    "lat": 60.205529
+  },
+  "Hufthamar": {
+    "id": "NSR:StopPlace:59330",
+    "name": "Hufthamar ferjekai",
+    "lng": 5.200568,
+    "lat": 60.122772
+  },
+  "Krokeide": {
+    "id": "NSR:StopPlace:59331",
+    "name": "Krokeide ferjekai",
+    "lng": 5.290787,
+    "lat": 60.224205
+  },
+  "Husavik": {
+    "id": "NSR:StopPlace:59328",
+    "name": "Husavik ferjekai",
+    "lng": 5.279314,
+    "lat": 60.017294
+  },
+  "Sandvikvåg": {
+    "id": "NSR:StopPlace:58462",
+    "name": "Sandvikvåg ferjekai",
+    "lng": 5.334045,
+    "lat": 59.968155
+  },
+  "Jektevik": {
+    "id": "NSR:StopPlace:64573",
+    "name": "Jektevik terminal",
+    "lng": 5.311595,
+    "lat": 60.391986
+  },
+  "Hodnanes": {
+    "id": "NSR:StopPlace:58460",
+    "name": "Hodnanes ferjekai",
+    "lng": 5.557958,
+    "lat": 59.889732
+  },
+  "Nordhuglo": {
+    "id": "NSR:StopPlace:58461",
+    "name": "Nordhuglo ferjekai",
+    "lng": 5.5634,
+    "lat": 59.866661
+  },
+  "Jondal": {
+    "id": "NSR:StopPlace:59335",
+    "name": "Jondal ferjekai",
+    "lng": 6.251408,
+    "lat": 60.275707
+  },
+  "Tørvikbygd": {
+    "id": "NSR:StopPlace:59336",
+    "name": "Tørvikbygd ferjekai",
+    "lng": 6.171419,
+    "lat": 60.300993
+  },
+  "Langevåg": {
+    "id": "NSR:StopPlace:58913",
+    "name": "Langevåg hurtigbåtkai",
+    "lng": 6.189028,
+    "lat": 62.444473
+  },
+  "Buavåg": {
+    "id": "NSR:StopPlace:58464",
+    "name": "Buavåg ferjekai",
+    "lng": 5.318491,
+    "lat": 59.597966
+  },
+  "Lavik": {
+    "id": "NSR:StopPlace:58338",
+    "name": "Lavik kai",
+    "lng": 5.507973,
+    "lat": 61.10482
+  },
+  "Oppedal": {
+    "id": "NSR:StopPlace:58658",
+    "name": "Oppedal ferjekai",
+    "lng": 5.505626,
+    "lat": 61.054378
+  },
+  "Leirvåg": {
+    "id": "NSR:StopPlace:58475",
+    "name": "Leirvågen ferjekai",
+    "lng": 5.004903,
+    "lat": 60.814519
+  },
+  "Sløvåg": {
+    "id": "NSR:StopPlace:58341",
+    "name": "Sløvågen ferjekai",
+    "lng": 5.063533,
+    "lat": 60.857079
+  },
+  "Lote": {
+    "id": "NSR:StopPlace:58329",
+    "name": "Lote ferjekai",
+    "lng": 6.079347,
+    "lat": 61.864152
+  },
+  "Anda": {
+    "id": "NSR:StopPlace:58334",
+    "name": "Anda ferjekai",
+    "lng": 6.082118,
+    "lat": 61.846276
+  },
+  "Oldeide": {
+    "id": "NSR:StopPlace:58321",
+    "name": "Oldeide ferjekai",
+    "lng": 5.078256,
+    "lat": 61.879174
+  },
+  "Måløy": {
+    "id": "NSR:StopPlace:58322",
+    "name": "Måløy ferjekai",
+    "lng": 5.118717,
+    "lat": 61.938426
+  },
+  "Ranavik": {
+    "id": "NSR:StopPlace:58472",
+    "name": "Ranavik kai",
+    "lng": 5.655513,
+    "lat": 59.813224
+  },
+  "Skjersholmane": {
+    "id": "NSR:StopPlace:63215",
+    "name": "Skjersholmane ferjekai",
+    "lng": 5.465446,
+    "lat": 59.749656
+  },
+  "Rysjedalsvika": {
+    "id": "NSR:StopPlace:58335",
+    "name": "Rysjedalsvika kai",
+    "lng": 5.283705,
+    "lat": 61.114127
+  },
+  "Krakhella": {
+    "id": "NSR:StopPlace:58333",
+    "name": "Krakhella kai",
+    "lng": 5.018606,
+    "lat": 61.129188
+  },
+  "Rutledal": {
+    "id": "NSR:StopPlace:58340",
+    "name": "Rutledal ferjekai",
+    "lng": 5.189364,
+    "lat": 61.074025
+  },
+  "Stårheim": {
+    "id": "NSR:StopPlace:58328",
+    "name": "Stårheim ferjekai",
+    "lng": 5.724703,
+    "lat": 61.914078
+  },
+  "Isane": {
+    "id": "NSR:StopPlace:58318",
+    "name": "Isane ferjekai",
+    "lng": 5.715213,
+    "lat": 61.880914
+  },
+  "Gjermundshamn": {
+    "id": "NSR:StopPlace:59334",
+    "name": "Gjermundshamn ferjekai",
+    "lng": 5.920072,
+    "lat": 60.061396
+  },
+  "Jektavik": {
+    "id": "NSR:StopPlace:58316",
+    "name": "Jektavik ferjekai",
+    "lng": 5.521479,
+    "lat": 59.885952
+  },
+  "Kleppestø": {
+    "id": "NSR:StopPlace:32539",
+    "name": "Kleppestø båtkai",
+    "lng": 5.227212,
+    "lat": 60.406569
+  },
+  "Bergen": {
+    "id": "NSR:StopPlace:58090",
+    "name": "Bergen Skoltegrunnskaien",
+    "lng": 5.314368,
+    "lat": 60.401203
+  },
+  "Knarvik": {
+    "id": "NSR:StopPlace:59246",
+    "name": "Knarvik kai",
+    "lng": 5.287074,
+    "lat": 60.541907
+  },
+  "Frekhaug": {
+    "id": "NSR:StopPlace:59411",
+    "name": "Frekhaug kai",
+    "lng": 5.248595,
+    "lat": 60.517745
+  }
+}
